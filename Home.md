@@ -1,1 +1,2 @@
-Welcome to the issue-tracker wiki!
+- 그라운드 룰
+- 커밋 컨벤션
