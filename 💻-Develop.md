@@ -7,5 +7,6 @@ DB 설계
 
 고민 사항
 </details>
+<details>
 <summary><h3>ios</h3></summary>
 </details>
