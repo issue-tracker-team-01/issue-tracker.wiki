@@ -1,4 +1,4 @@
-### 🏠 Home
+### [🏠 Home](https://github.com/issue-tracker-team-01/issue-tracker/wiki)
 
 ## 🎯 project Rule
 - [Ground Rules](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%F0%9F%8C%8F-Ground-Rules)
