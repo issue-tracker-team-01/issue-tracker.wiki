@@ -1,7 +1,7 @@
 <details>
-<summary>📄 Daily Scrum</summary>
+<summary><h3>📄 Daily Scrum</h3></summary>
 </details>
 
 <details>
-<summary>💬 주간 회고</summary>
+<summary><h3>💬 주간 회고</h3></summary>
 </details>
