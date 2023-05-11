@@ -21,7 +21,7 @@
 <summary>회의록</summary>
 <div markdown="1">
 
-- [회의1](https://github.com/issue-tracker-team-01/issue-tracker/wiki/2023-05-08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023/05/08](https://github.com/issue-tracker-team-01/issue-tracker/wiki/2023-05-08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [회의2]()
 
 </div>
