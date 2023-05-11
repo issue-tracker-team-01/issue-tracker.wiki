@@ -17,5 +17,31 @@
 ##  🚌 IOS
 
 ## 🗣️ metting
-- [daily scrum]()
-- [주간 회고]()
+<details>
+<summary>회의록</summary>
+<div markdown="1">
+
+- [회의1]()
+- [회의2]()
+
+</div>
+</details>
+
+<details>
+<summary>daily scrum</summary>
+<div markdown="1">
+
+- [2023/05/08]()
+- []()
+
+</div>
+</details>
+
+<details>
+<summary>주간 회고</summary>
+<div markdown="1">
+
+- [2023/05/12]()
+
+</div>
+</details>
