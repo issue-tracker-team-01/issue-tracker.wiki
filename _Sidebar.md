@@ -13,7 +13,7 @@
 - [컴포넌트 구조]()
 
 ## 🚓 Backend
-- [개념적 데이터 모델링]()
+- [개념적 데이터 모델링](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%5BBE%5D-%EA%B0%9C%EB%85%90%EC%A0%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 - [논리적 데이터 모델링]()
 - [API 명세서]()
 
