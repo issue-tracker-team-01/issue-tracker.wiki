@@ -37,4 +37,5 @@
 
 
 ## 🗂️ WIKI
+[노션 링크](https://rectangular-partridge-2f9.notion.site/Issue-Tracker-a0b0b21abab44202affc545d2abfaa76)
  
