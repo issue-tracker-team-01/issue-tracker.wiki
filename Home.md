@@ -1,5 +1,6 @@
 ## 🔫 Issue Tracker
-- 기간 : 2023.05.08 ~ 2023.06.02
+- `Description` : 2023 코드스쿼드 마스터즈 프로젝트 - 이슈 트래커
+- `Since` : 2023.05.08 ~ 2023.06.02 (4주)
 
 ## 👥 Team Members
 | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/949044a4-d36c-496c-af78-d7367b7a745f" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/e7292b8b-71b0-418f-b5dd-a0da199d1dee" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/ab549909-7f7a-45da-8fcb-c57a823fe1cc" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/f1c763a5-d2e1-4dc0-824a-51137066eb7e" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/abd59825-1d9b-4886-ba7b-3d0fb51d9302" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/1969ae9a-dffe-43ee-a0f6-2dd7cd9bad86" width="100px" /> | <img src="https://github.com/issue-tracker-team-01/issue-tracker/assets/115215178/d2a3d1dc-9c13-48e4-9814-4333240f60b3" width="100px" /> |
