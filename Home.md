@@ -34,7 +34,7 @@
 <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=Java&logoColor=white"/> <img src="https://img.shields.io/badge/Intellij-000000?style=flat&logo=IntellijIDEA&logoColor=white"/> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=AmazonAWS&logoColor=white"/> 
 
 ### IOS
-
+<img src="https://img.shields.io/badge/SWIFT-F05138?style=for-the-badge&logo=swift&logoColor=white">
 
 ## 🗂️ WIKI
 [노션 링크](https://rectangular-partridge-2f9.notion.site/Issue-Tracker-a0b0b21abab44202affc545d2abfaa76)
