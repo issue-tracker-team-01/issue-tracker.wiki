@@ -5,7 +5,7 @@
 - [브랜치 전략, 커밋 컨벤션]()
 
 ## 🥎 공통
-- [api 명세서]()
+- [api 명세서](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%F0%9F%A7%BE-api-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [sprint]()
 
 ## 🏎️ Frontend
