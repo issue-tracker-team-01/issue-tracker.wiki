@@ -25,7 +25,7 @@
 
 
 ##  🚌 IOS
-
+- [작업관리](https://www.notion.so/iOS-783bc3f0e26b436183adde0cb060c620)
 ## 🗣️ metting
 <details>
 <summary>회의록</summary>
