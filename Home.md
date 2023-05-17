@@ -8,7 +8,7 @@
 |                             [Poco(FE)](https://github.com/poco111)                             |                             [Daon(FE)](https://github.com/saseungg)                             |                              [Dewey(BE)](https://github.com/jaea-kim)                             |                            [Manju(BE)](https://github.com/JeonHyoChang)                            |                            [Core(BE)](https://github.com/meena2003)                            |                         [Haena(IOS)](https://github.com/boriiiborii)                                                     |                             [Harim(IOS)](https://github.com/harimrim)                             |
 
 ## 👊 각오 및 목표
-`포코` : 
+`포코` : 협업 방식과 팀 프로젝트 과정을 이해하기👨🏿‍💻
 
 `다온` : 협업 방식을 배우고 백엔드 서버와 통신을 어떻게 주고 받는지 이해하기!
 
