@@ -33,6 +33,8 @@
 
 - [2023/05/08](https://github.com/issue-tracker-team-01/issue-tracker/wiki/2023-05-08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023/05/09](https://github.com/issue-tracker-team-01/issue-tracker/wiki/2023-05-09-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023/05/15](https://www.notion.so/5-15-2-890aa6ea254d482fa6bde4d14b7a00e0?pvs=4)
+
 
 </div>
 </details>
@@ -41,8 +43,13 @@
 <summary>daily scrum</summary>
 <div markdown="1">
 
-- [2023/05/08]()
-- []()
+- [2023/05/10](https://www.notion.so/5-10-1-22e9ced60a2143b490586f4f42d3aa32?pvs=4)
+- [2023/05/11](https://www.notion.so/5-11-1-a216a6635d0b4284b22bbdcc5a0f1cc0?pvs=4)
+- [2023/05/12](https://www.notion.so/5-12-1-24eb1130da274d889264342f3e09aa73?pvs=4)
+- [2023/05/15](https://www.notion.so/5-15-2-09942b01d44d48ab82028abbad10b100?pvs=4)
+- [2023/05/16](https://www.notion.so/5-16-2-16e7d5f685754f39a0e2d2e2697adbab?pvs=4)
+- [2023/05/17](https://www.notion.so/5-17-2-c935f11c07774c13830c317d9ee25052?pvs=4)
+- [2023/05/18](https://www.notion.so/5-18-2-a2452337cc0843178f8968390c715437?pvs=4)
 
 </div>
 </details>
@@ -51,7 +58,7 @@
 <summary>주간 회고</summary>
 <div markdown="1">
 
-- [2023/05/12]()
+- [2023/05/15(1주차)](https://www.notion.so/1-e04da07cb5254b82bca74e8a6eeaadd7?pvs=4)
 
 </div>
 </details>
