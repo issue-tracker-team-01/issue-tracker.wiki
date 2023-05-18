@@ -23,7 +23,7 @@
 <details>
 <summary>인프라</summary>
 <div markdown="1">
-- [인프라]()
+- [aws 설계]()
 
 </div>
 </details>
