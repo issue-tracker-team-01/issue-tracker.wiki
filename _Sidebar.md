@@ -2,7 +2,7 @@
 
 ## 🎯 project Rule
 - [Ground Rules](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%F0%9F%8C%8F-Ground-Rules)
-- [브랜치 전략, 커밋 컨벤션]()
+- [브랜치 전략, 커밋 컨벤션](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5,-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🥎 공통
 - [api 명세서](https://github.com/issue-tracker-team-01/issue-tracker/wiki/%F0%9F%A7%BE-api-%EB%AA%85%EC%84%B8%EC%84%9C)
