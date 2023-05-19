@@ -72,6 +72,7 @@
 <div markdown="1">
 
 - [2023/05/15(1주차)](https://www.notion.so/1-e04da07cb5254b82bca74e8a6eeaadd7?pvs=4)
+- [2023/05/19(2주차)](https://rectangular-partridge-2f9.notion.site/2-369024973aef42039987c3dfa55df65e)
 
 </div>
 </details>
